@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 292｜Journal Soul: keeps the photo and leaves its subject as one small emotional icon that looks quickly drawn from memory — simple, round, slightly irregular shapes with a wobbly outline, a gap or two and a few colour patches, in a controlled yuru-kawaii clumsiness — in hand-drawn ink, coloured pencil, wax pastel and gouache marks on textured paper with fibres, grain, slight bleed and uneven coverage, in a friendly low-key palette of cream, warm beige, misty blue, sage green, soft orange, light pink and warm brown from the photo, hanging alone in extreme whitespace like a mark in a private journal, with an optional short handwritten word or note in a light, slightly unsteady type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-292 or asks for a journal-style emotional icon, yuru-kawaii doodle mark or handmade memory logo from a photo.",
-  "short_description": "手账灵魂：把照片主体收成一个像凭记忆随手画下、带墨线和蜡笔颗粒的情绪小图标",
+  "short_description": "悬空单件小物·蜡笔干擦·厚纸杯垫：把照片主体收成一个像凭记忆随手画下、带墨线和蜡笔颗粒的情绪小图标",
   "zh-CN": {
-    "name": "手账灵魂",
+    "name": "悬空单件小物·蜡笔干擦·厚纸杯垫",
+    "old_name": "手账灵魂",
+    "open": "岩壁、木桌和满墙花砖全不见了。粗纹纸中央孤零零悬着干蜡笔涂得歪歪扭扭的小物件，像凭记忆随手画的记号。",
+    "points": [
+      {
+        "title": "没手也在自己倒酒",
+        "text": "红酒正从歪着的瓶口流进杯里，倒红酒那张却把两只手全删了。瓶和杯悬在纸上自顾自干活，杯旁蹦出三道红短线，没画人反倒更有动静。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "硬餐具画得轻飘飘",
+        "text": "铁板烧餐具那张，原照里的陶盘和铁铲沉甸甸的。成品用干蜡笔涂得处处漏白、边线歪扭，盘底只蹭几笔浅黄当影子，硬餐具立马轻飘飘的，像小店菜单上随手画的小贴纸。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "这一套分两步来：先删空背景，把核心主体压成小符号摆在纸中央，脱离普通插画的满铺；再用干蜡笔涂色，要求边线抖动、涂色不匀并露纸纹，带着明显的手绘糙感。",
+    "trick_prompt": "删去背景，只将主体提炼为小型手绘符号悬于粗纹纸中央；干蜡笔涂色，轮廓微抖、色块不匀并露纸面颗粒，旁配两三道短动效线。",
+    "when": "有鲜明物件或利落动作的照片：一只攀岩鞋、倒酒的瓶和杯、一副餐具，或满墙花砖里的单块花纹。",
     "tagline": "把照片主体收成一个像凭记忆随手画下的情绪小图标，像私人手账里的标记。",
     "look": "原照片保留；主体像被人凭记忆很快画下来：形状圆、略不规则，轮廓轻微抖动，可以有一两处缺口，只用少量色块，笨拙得有分寸，带一点安静的幽默。墨线、彩铅、蜡笔和水粉的痕迹都留在纸上，有纤维、颗粒、轻微渗色和不均匀覆盖。颜色亲切、低刺激：奶油白、暖米、雾蓝、鼠尾草绿、柔和橙、浅粉、暖棕。小图标独自悬在大片空白里，如果有字，只是一个短词或手写片段，字体轻、略带手写的不稳定感。",
     "traits": ["情绪图标", "手账标记", "蜡笔水粉", "亲切笨拙", "极端留白"],
