@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 292｜Journal Soul: keeps the photo and leaves its subject as one small emotional icon that looks quickly drawn from memory — simple, round, slightly irregular shapes with a wobbly outline, a gap or two and a few colour patches, in a controlled yuru-kawaii clumsiness — in hand-drawn ink, coloured pencil, wax pastel and gouache marks on textured paper with fibres, grain, slight bleed and uneven coverage, in a friendly low-key palette of cream, warm beige, misty blue, sage green, soft orange, light pink and warm brown from the photo, hanging alone in extreme whitespace like a mark in a private journal, with an optional short handwritten word or note in a light, slightly unsteady type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-292 or asks for a journal-style emotional icon, yuru-kawaii doodle mark or handmade memory logo from a photo.",
+  "skill_description": "XXD Panel 292｜Lone Floating Object: keeps the photo and leaves its subject as one small emotional icon that looks quickly drawn from memory — simple, round, slightly irregular shapes with a wobbly outline, a gap or two and a few colour patches, in a controlled yuru-kawaii clumsiness — in hand-drawn ink, coloured pencil, wax pastel and gouache marks on textured paper with fibres, grain, slight bleed and uneven coverage, in a friendly low-key palette of cream, warm beige, misty blue, sage green, soft orange, light pink and warm brown from the photo, hanging alone in extreme whitespace like a mark in a private journal, with an optional short handwritten word or note in a light, slightly unsteady type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-292 or asks for a journal-style emotional icon, yuru-kawaii doodle mark or handmade memory logo from a photo.",
   "short_description": "悬空单件小物·蜡笔干擦·厚纸杯垫：把照片主体收成一个像凭记忆随手画下、带墨线和蜡笔颗粒的情绪小图标",
   "zh-CN": {
     "name": "悬空单件小物·蜡笔干擦·厚纸杯垫",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Journal Soul",
+    "name": "Lone Floating Object · Dry Crayon · Thick Paper Coaster",
+    "old_name": "Journal Soul",
+    "open": "The rock face, wooden table and wall of patterned tiles are all gone. A lone little object hangs in the middle of rough-textured paper, wonky with dry crayon, like a mark sketched from memory.",
+    "points": [
+      {
+        "title": "Pouring wine without hands",
+        "text": "In the wine-pouring image, red wine runs from a tilted bottle into a glass, but both hands have disappeared. The bottle and glass float on the paper, getting on with the pour by themselves. Three short red lines pop beside the glass; with no person drawn, the scene feels even livelier.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "Hard tableware, light as air",
+        "text": "In the teppanyaki tableware image, the ceramic plate and metal spatula in the original photo look weighty. In the finished image, dry crayon leaves patches of white paper showing, and the outlines wobble. A few pale yellow strokes under the plate stand in for its shadow, and suddenly the hard tableware feels light as air, like a little sticker someone might doodle on a shop menu.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "This approach has two steps. First, clear away the background and reduce the main subject to a small symbol in the centre of the paper, so it no longer fills the frame like a typical illustration. Then colour it with dry crayon: ask for wobbly edges, uneven fill and visible paper grain to keep that unmistakably rough, hand-drawn feel.",
+    "trick_prompt": "Remove the background and reduce the subject to a small hand-drawn symbol floating in the centre of rough-textured paper; colour it with dry crayon, with slightly wobbly outlines, uneven colour and visible paper grain, plus two or three short motion lines beside it.",
+    "when": "Photos with a clear object or a crisp action: a climbing shoe, a bottle pouring into a glass, a set of tableware, or a single tile motif from a wall covered in patterned tiles.",
     "tagline": "Leaves the subject of your photo as one small emotional icon that looks quickly drawn from memory.",
     "look": "Your photo stays; the subject looks as if someone sketched it from memory in a few seconds: round, slightly irregular shapes, a wobbly outline with a gap or two and only a few patches of colour, clumsy in a controlled way and quietly funny. Ink line, coloured pencil, wax pastel and gouache marks stay on the paper, with fibres, grain, slight bleed and uneven coverage. Colours are friendly and low-key: cream, warm beige, misty blue, sage green, soft orange, light pink and warm brown. The icon hangs alone in wide whitespace like a mark in a private journal, and any text is one short word or handwritten fragment in a light, slightly unsteady type.",
     "traits": ["Emotional icon", "Journal mark", "Crayon and gouache", "Friendly clumsiness", "Extreme whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "手帳のこころ",
-    "tagline": "写真の主役を、記憶を頼りにさっと描いたような、手帳のしるしになる小さな感情アイコンにします。",
+    "name": "宙に浮く小物・クレヨンのかすれ塗り・厚紙のコースター",
+    "old_name": "手帳のこころ",
+    "open": "岩壁も木のテーブルも、壁いっぱいのタイルも消えています。ざらついた紙の真ん中に、小物がひとつ、ぽつんと宙に浮いています。クレヨンのかすれた色と歪んだ形は、記憶をたどってさっと描いた印のようです。",
+    "points": [
+      {
+        "title": "手を描かずにワインを注ぐ",
+        "text": "ワインを注ぐ絵では、傾いた瓶の口から赤ワインがグラスへ流れています。注ぐ手もグラスを持つ手も消えて、瓶とグラスだけが紙の上に浮かんだまま、ワインが注がれているようです。グラスのそばに赤い短線が3本跳ねていて、人を描かないぶん、動きが出ています。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "硬い道具も軽やか",
+        "text": "鉄板焼きの道具の絵では、元の写真の陶器の皿と鉄のヘラが、ずっしり重そうです。仕上がりはクレヨンのかすれ塗りで、あちこちに白が残り、輪郭も歪んでいます。皿の下には影として薄い黄色を数筆こすっただけ。硬い道具がたちまち軽やかになって、小さなお店のメニューにさっと描かれたシールみたいです。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "手順は2つです。まず背景を消し、主役を小さな記号にして紙の中央に置き、イラストを画面いっぱいに敷き詰める描き方を避けます。次にクレヨンのかすれ塗りをし、輪郭を揺らし、色むらを残して紙の目を見せると、手描きの素朴なざらつきが出ます。",
+    "trick_prompt": "背景を消し、主役だけを小さな手描きの記号にして、ざらついた紙の中央に浮かべる。クレヨンのかすれ塗りで、輪郭を少し揺らし、色むらを残して紙の目を見せる。そばに動きを表す短い線を2、3本添える。",
+    "when": "目を引く物や、きびきびした動きのある写真に。片方だけのクライミングシューズ、ワインを注ぐ瓶とグラス、食器一式、壁いっぱいに貼られたタイルのうち1枚など。",
+    "tagline": "写真の主役を、記憶をたどってさっと描いたような小さな感情アイコンにします。手帳にそっと残す目印のようです。",
     "look": "元の写真は残し、主役は誰かが記憶を頼りに数秒で描いたように見えます。形は丸く少し不規則で、輪郭はわずかに震え、ひとつふたつ欠けがあってもよく、色面は少しだけです。不器用さには節度があり、静かなユーモアがあります。墨の線、色鉛筆、クレヨン、ガッシュの跡が紙に残り、繊維、粒子、軽いにじみ、むらのある塗りがあります。色は親しみやすく穏やかなクリーム、温かなベージュ、霧の青、セージグリーン、柔らかなオレンジ、淡いピンク、温かな茶です。アイコンは広い余白にひとつだけ浮かび、文字があっても短い言葉か手書きの断片ひとつで、軽く少し揺れのある書体です。",
-    "traits": ["感情のアイコン", "手帳のしるし", "クレヨンとガッシュ", "親しみのある不器用さ", "大胆な余白"],
+    "traits": ["感情アイコン", "手帳の目印", "クレヨンとガッシュ", "親しみやすい不器用さ", "極端な余白"],
     "good": [
       "気持ちの記憶が宿る日用品：一杯のコーヒー、鍵、観葉植物、スリッパ",
       "表情やしぐさのあるペットや人：伸びをする猫、舌を出した犬、頬杖をつく人",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "다이어리 영혼",
-    "tagline": "사진 속 주인공을 기억에 기대어 재빨리 그린 듯한, 다이어리 표시 같은 작은 감정 아이콘으로 남깁니다.",
+    "name": "떠 있는 소품 · 크레용 드라이 터치 · 두꺼운 종이 컵받침",
+    "old_name": "다이어리 영혼",
+    "open": "바위벽도, 나무 탁자도, 벽을 가득 채운 타일도 사라졌어요. 거친 종이 한가운데 작은 물건 하나가 덩그러니 떠 있어요. 마른 크레용으로 비뚤비뚤 칠한 모습이 기억을 더듬어 휙 그린 표시 같아요.",
+    "points": [
+      {
+        "title": "손 없이도 와인이 따라져요",
+        "text": "기울어진 병목에서 레드 와인이 잔으로 흘러들어요. 와인을 따르는 그림에서는 손 두 개를 모두 지웠어요. 병과 잔은 종이 위에 떠서 저절로 일을 하고, 잔 옆에는 짧은 빨간 선 세 개가 튀어나와요. 사람이 없으니 오히려 더 움직임이 느껴져요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "단단한 식기가 가볍게",
+        "text": "철판구이 식기 그림의 원본 사진에서는 도자기 접시와 철 주걱이 묵직해 보여요. 완성 그림은 크레용 드라이 터치로 여기저기 흰 종이 결이 드러나게 칠하고, 테두리도 비뚤비뚤하게 그렸어요. 접시 밑에는 옅은 노란색을 몇 번 슥 그어 그림자를 냈어요. 단단한 식기가 금세 가벼워져, 작은 가게 메뉴에 휙 그려 붙인 스티커 같아요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "이 방식은 두 단계로 하면 돼요. 먼저 배경을 비우고 주인공을 작은 기호처럼 종이 한가운데 띄워 놓아, 보통 삽화처럼 화면을 가득 채우지 않아요. 그다음 마른 크레용으로 칠하면서 테두리는 흔들리고 색은 고르지 않게, 종이 결은 드러나게 해요. 손으로 그린 투박한 느낌이 또렷해져요.",
+    "trick_prompt": "배경을 지우고, 주인공만 작은 손그림 기호로 다듬어 거친 종이 한가운데 띄우기; 크레용 드라이 터치로 채색하고 윤곽은 살짝 흔들리게, 색면은 고르지 않게, 종이 결은 드러나게, 옆에 짧은 동작선 두세 개",
+    "when": "뚜렷한 물건이나 간결한 동작이 담긴 사진에 잘 맞아요. 클라이밍화 한 짝, 와인을 따르는 병과 잔, 식기 한 벌, 또는 벽을 가득 채운 타일 속 타일 무늬 한 조각 같은 사진이에요.",
+    "tagline": "사진 속 주인공을 기억을 더듬어 휙 그린 듯한 작은 감정 아이콘 하나로 담아, 개인 다이어리의 표시처럼 보여요.",
     "look": "원본 사진은 남기고, 주인공은 누군가 기억에 기대어 몇 초 만에 그린 것처럼 보입니다. 형태는 둥글고 조금 불규칙하며, 윤곽은 살짝 떨리고 한두 군데 비어 있어도 되며, 색면은 몇 개뿐입니다. 서툶에는 절제가 있고 조용한 유머가 있습니다. 잉크 선, 색연필, 크레용, 과슈 자국이 종이에 남아 섬유, 입자, 살짝 번진 색, 고르지 않은 칠이 보입니다. 색은 친근하고 순한 크림, 따뜻한 베이지, 안개 파랑, 세이지 그린, 부드러운 주황, 연분홍, 따뜻한 갈색입니다. 아이콘은 넓은 여백에 홀로 떠 있고, 글자가 있다면 짧은 단어나 손글씨 조각 하나뿐이며 가볍고 살짝 흔들리는 서체입니다.",
-    "traits": ["감정 아이콘", "다이어리 표시", "크레용과 과슈", "다정한 서툶", "극단적 여백"],
+    "traits": ["감정 아이콘", "다이어리 표시", "크레용과 과슈", "친근하고 서툰 느낌", "극단적인 여백"],
     "good": [
       "감정의 기억이 담긴 일상 물건: 커피 한 잔, 열쇠, 화분, 슬리퍼 한 짝",
       "표정이나 몸짓이 있는 반려동물과 사람: 기지개 켜는 고양이, 혀를 내민 강아지, 턱을 괸 사람",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "روح دفتر اليوميات",
-    "tagline": "يترك العنصر الرئيسي في صورتك أيقونة عاطفية صغيرة تبدو كأنها رُسمت بسرعة من الذاكرة.",
+    "name": "غرض معلّق · فرك جاف بالألوان الشمعية · قاعدة أكواب من ورق سميك",
+    "old_name": "روح دفتر اليوميات",
+    "open": "اختفت الجدران الصخرية والطاولة الخشبية والبلاط المزيّن الذي يغطي الجدار كله. بقي في وسط الورق ذي الملمس الخشن غرض صغير وحيد معلّق، مرسوم بالألوان الشمعية الجافة بخطوط متعرجة؛ كأنه علامة رُسمت على عجل من الذاكرة.",
+    "points": [
+      {
+        "title": "زجاجة تصبّ النبيذ بلا يدين",
+        "text": "في صورة سكب النبيذ، يتدفق النبيذ الأحمر من فوهة زجاجة مائلة إلى كأس، لكن الرسم حذف اليدين كلتيهما. الزجاجة والكأس معلّقتان على الورق ويجري السكب وحده، وبجوار الكأس تقفز ثلاثة خطوط حمراء قصيرة؛ وحذف اليدين يجعل المشهد أكثر حركة.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "أدوات ثقيلة تبدو خفيفة",
+        "text": "في صورة أدوات المائدة أمام صفيحة الشواء، يبدو الطبق الخزفي والأداة المعدنية المسطحة في الصورة الأصلية ثقيلين. في الرسم، يترك التلوين الجاف بالألوان الشمعية مساحات بيضاء في كل مكان، وتبدو الحواف ملتوية؛ ولا يظهر تحت الطبق إلا بضع لمسات صفراء باهتة كظل، فتبدو الأدوات الصلبة خفيفة فجأة، كملصق مرسوم على عجل في قائمة مطعم صغير.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "تتكوّن هذه الطريقة من خطوتين: احذف الخلفية أولاً، واختزل العنصر الأساسي إلى رمز صغير في وسط الورق، واترك حوله مساحة بيضاء واسعة بدلاً من ملء الرسم كالمعتاد. ثم لوّنه بالألوان الشمعية الجافة، مع خطوط خارجية مهتزة وتلوين غير متساوٍ وملمس الورق ظاهراً، ليبقى أثر الرسم اليدوي الخشن واضحاً.",
+    "trick_prompt": "احذف الخلفية، واختزل العنصر الأساسي وحده إلى رمز صغير مرسوم باليد ومعلّق في وسط ورق ذي ملمس خشن؛ لوّنه بالألوان الشمعية الجافة، مع خطوط خارجية مهتزة قليلاً ومساحات لونية غير متساوية وحبيبات سطح الورق ظاهرة، وأضف بجانبه خطين أو ثلاثة خطوط حركة قصيرة.",
+    "when": "صور فيها غرض واضح أو حركة سريعة: حذاء تسلّق واحد، زجاجة وكأس يُسكب فيهما النبيذ، أدوات مائدة، أو زخرفة واحدة من جدار مغطى بالبلاط.",
+    "tagline": "يحوّل العنصر الأساسي في الصورة إلى أيقونة عاطفية صغيرة، كأنها رُسمت على عجل من الذاكرة، مثل علامة في دفتر يوميات شخصي.",
     "look": "تبقى صورتك، ويبدو العنصر كأن أحدهم رسمه من الذاكرة في ثوانٍ: أشكال مستديرة غير منتظمة قليلاً، وخط خارجي مرتعش فيه فجوة أو اثنتان، وبقع لونية قليلة، وخرق محسوب فيه دعابة هادئة. تبقى على الورق آثار خط الحبر والأقلام الملوّنة وأقلام الشمع والغواش، مع الألياف والحبيبات ونزيف خفيف وتغطية غير متساوية. الألوان ودودة هادئة: كريمي وبيج دافئ وأزرق ضبابي وأخضر مريمي وبرتقالي ناعم ووردي فاتح وبني دافئ. تعلّق الأيقونة وحدها في فراغ واسع كعلامة في دفتر يوميات خاص، وإن وُجد نص فهو كلمة قصيرة واحدة أو قصاصة بخط اليد بحروف خفيفة غير ثابتة قليلاً.",
-    "traits": ["أيقونة عاطفية", "علامة دفتر يوميات", "أقلام شمع وغواش", "خرق ودود", "فراغ واسع جداً"],
+    "traits": ["أيقونة عاطفية", "علامة في دفتر يوميات", "ألوان شمعية وغواش", "عفوية محبّبة وغير متقنة", "مساحة بيضاء شاسعة"],
     "good": [
       "أشياء يومية تحمل شعوراً: فنجان قهوة، مفتاح، نبتة منزلية، خُفّ",
       "حيوانات أليفة وأشخاص لهم تعبير أو وضعية: قطة تتمطّى، كلب يُخرج لسانه، شخص يسند ذقنه بيده",

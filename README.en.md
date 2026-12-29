@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 292｜Journal Soul
+# XXD Panel 292｜Lone Floating Object · Dry Crayon · Thick Paper Coaster
 
 **Leaves the subject of your photo as one small emotional icon that looks quickly drawn from memory.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The rock face, wooden table and wall of patterned tiles are all gone. A lone little object hangs in the middle of rough-textured paper, wonky with dry crayon, like a mark sketched from memory.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="Pouring wine without hands"><br><strong>Pouring wine without hands</strong><br>In the wine-pouring image, red wine runs from a tilted bottle into a glass, but both hands have disappeared. The bottle and glass float on the paper, getting on with the pour by themselves. Three short red lines pop beside the glass; with no person drawn, the scene feels even livelier.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Hard tableware, light as air"><br><strong>Hard tableware, light as air</strong><br>In the teppanyaki tableware image, the ceramic plate and metal spatula in the original photo look weighty. In the finished image, dry crayon leaves patches of white paper showing, and the outlines wobble. A few pale yellow strokes under the plate stand in for its shadow, and suddenly the hard tableware feels light as air, like a little sticker someone might doodle on a shop menu.</td>
+  </tr>
+</table>
+
+**Steal this trick:** This approach has two steps. First, clear away the background and reduce the main subject to a small symbol in the centre of the paper, so it no longer fills the frame like a typical illustration. Then colour it with dry crayon: ask for wobbly edges, uneven fill and visible paper grain to keep that unmistakably rough, hand-drawn feel.
+
+Copy this line:
+
+> Remove the background and reduce the subject to a small hand-drawn symbol floating in the centre of rough-textured paper; colour it with dry crayon, with slightly wobbly outlines, uneven colour and visible paper grain, plus two or three short motion lines beside it.
+
+**When to use it:** Photos with a clear object or a crisp action: a climbing shoe, a bottle pouring into a glass, a set of tableware, or a single tile motif from a wall covered in patterned tiles.
+
+**Formerly:** Journal Soul<br>**Keywords:** Emotional icon · Journal mark · Crayon and gouache · Friendly clumsiness · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 292 prompt.
 
-- **What it looks like:** Your photo stays; the subject looks as if someone sketched it from memory in a few seconds: round, slightly irregular shapes, a wobbly outline with a gap or two and only a few patches of colour, clumsy in a controlled way and quietly funny. Ink line, coloured pencil, wax pastel and gouache marks stay on the paper, with fibres, grain, slight bleed and uneven coverage. Colours are friendly and low-key: cream, warm beige, misty blue, sage green, soft orange, light pink and warm brown. The icon hangs alone in wide whitespace like a mark in a private journal, and any text is one short word or handwritten fragment in a light, slightly unsteady type.
-- **Keywords:** Emotional icon · Journal mark · Crayon and gouache · Friendly clumsiness · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
